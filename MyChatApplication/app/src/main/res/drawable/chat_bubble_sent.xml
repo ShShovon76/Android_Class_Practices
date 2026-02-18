@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="18dp"
+                android:topRightRadius="4dp"
+                android:bottomLeftRadius="18dp"
+                android:bottomRightRadius="18dp" />
+            <solid android:color="@color/sent_message_bg" />
+        </shape>
+    </item>
+    <item android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="18dp"
+                android:topRightRadius="4dp"
+                android:bottomLeftRadius="18dp"
+                android:bottomRightRadius="18dp" />
+            <solid android:color="@color/chat_bubble_shadow" />
+        </shape>
+    </item>
+</layer-list>

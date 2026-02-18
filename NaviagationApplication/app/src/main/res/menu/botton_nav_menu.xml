@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_menu_item"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_page1"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Page 1" />
+    <item
+        android:id="@+id/nav_page2"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Page 2" />
+    <item
+        android:id="@+id/nav_page3"
+        android:icon="@android:drawable/ic_lock_idle_charging"
+        android:title="Page 3" />
+    <item
+        android:id="@+id/nav_page4"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Page 4" />
+
+
+</menu>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/chatsFragment">
+
+    <!-- Bottom Tabs -->
+    <fragment
+        android:id="@+id/chatsFragment"
+        android:name="com.example.mychatapplication.mainfragments.ChatsFragment"
+        android:label="Chats">
+        <action
+            android:id="@+id/action_chats_to_chat"
+            app:destination="@id/chatFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactsFragment"
+        android:name="com.example.mychatapplication.mainfragments.ContactsFragment"
+        android:label="Contacts">
+        <action
+            android:id="@+id/action_contacts_to_chat"
+            app:destination="@id/chatFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.mychatapplication.mainfragments.ProfileFragment"
+        android:label="Profile">
+        <action
+            android:id="@+id/action_profile_to_edit"
+            app:destination="@id/editProfileFragment"/>
+    </fragment>
+
+    <!-- Non-tab Screens -->
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.mychatapplication.mainfragments.ChatFragment"
+        android:label="Chat">
+        <argument
+            android:name="userId"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.mychatapplication.mainfragments.EditProfileFragment"
+        android:label="Edit Profile"/>
+</navigation>

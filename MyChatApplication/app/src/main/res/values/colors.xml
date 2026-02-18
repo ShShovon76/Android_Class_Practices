@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Background Colors -->
+    <color name="light_gray">#F5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- New Chat App Colors -->
+    <color name="chat_background">#F8F9FA</color>
+    <color name="sent_message_bg">#2196F3</color>
+    <color name="received_message_bg">#FFFFFF</color>
+    <color name="sent_message_text">#FFFFFF</color>
+    <color name="received_message_text">#263238</color>
+    <color name="chat_bubble_shadow">#1E000000</color>
+    <color name="status_online">#4CAF50</color>
+    <color name="typing_indicator">#B0BEC5</color>
+    <color name="input_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="app_bar">#2196F3</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="primary_light">#BB86FC</color>
+    <color name="card_background">#FAFAFA</color>
+    <color name="error_red">#F44336</color>
+</resources>
